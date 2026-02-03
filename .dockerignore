@@ -1,0 +1,6 @@
+/.git
+/.Rhistory
+/.RData
+/renv
+/renv.lock
+/README.html

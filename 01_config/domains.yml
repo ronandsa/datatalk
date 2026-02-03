@@ -1,0 +1,17 @@
+transporte:
+  nome: "Transporte"
+  descricao: "corridas de taxi, valores, horarios, bairros, gorjetas"
+  env_var: "DB_TRANSPORTE_URL"
+  tabela_principal: "rides"
+
+saude:
+  nome: "Saúde"
+  descricao: "internacoes hospitalares, CID, estado, ano, sexo"
+  env_var: "DB_SAUDE_URL"
+  tabela_principal: "internacoes"
+
+financas:
+  nome: "Financas"
+  descricao: "orçamento público, despesas por secretaria e ano"
+  env_var: "DB_FINANCAS_URL"
+  tabela_principal: "despesas"
